@@ -75,7 +75,7 @@ KL looks like a distance but is **not one**. It is not symmetric, and a detour c
 
 **The proof uses:** [Jensen's inequality](../../3_probability/jensen/README.md)
 
-**Used by:** [The data processing inequality](../../5_information/data_processing/README.md), [The evidence lower bound (ELBO)](../../5_information/elbo/README.md), [Softmax maximizes score plus entropy](../../5_information/softmax_max_entropy/README.md), [Shannon's source coding theorem](../../5_information/source_coding/README.md)
+**Used by:** [The data processing inequality](../../5_information/data_processing/README.md), [The evidence lower bound (ELBO)](../../5_information/elbo/README.md), [Pinsker's inequality](../../5_information/pinsker/README.md), [Softmax maximizes score plus entropy](../../5_information/softmax_max_entropy/README.md), [Shannon's source coding theorem](../../5_information/source_coding/README.md)
 
 **Check it yourself:** `python prove.py gibbs_inequality` · [theorem.py](theorem.py)
 

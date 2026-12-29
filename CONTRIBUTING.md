@@ -47,7 +47,7 @@ Formulas use `` $`...`$ `` inside a sentence and a ` ```math ` block on their ow
 - **Optimization:** Nesterov's acceleration, Newton's quadratic convergence, strong duality, mirror descent.
 - **Probability:** Bernstein's inequality, Azuma's inequality, the matrix Chernoff bound, the Metropolis–Hastings algorithm.
 - **Statistics:** Neyman–Pearson, Rao–Blackwell, consistency of the bootstrap, double descent for linear regression.
-- **Information:** Fano's inequality, Pinsker's inequality, channel capacity, the rate–distortion function.
+- **Information:** Fano's inequality, channel capacity, the rate–distortion function.
 - **Deep learning:** the policy gradient theorem, the reparameterization trick, denoising score matching, the neural tangent kernel, rotary position encodings.
 
 By contributing, you agree that your work is published under the [MIT licence](LICENSE), and to follow the [code of conduct](CODE_OF_CONDUCT.md).

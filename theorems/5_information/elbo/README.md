@@ -90,5 +90,5 @@ The bound is only as good as the family of $`q`$ you allow. If two hidden variab
 
 **Check it yourself:** `python prove.py elbo` · [theorem.py](theorem.py)
 
-**Next theorem:** [Softmax maximizes score plus entropy](../../5_information/softmax_max_entropy/README.md)
+**Next theorem:** [Pinsker's inequality](../../5_information/pinsker/README.md)
 <!-- /bottom -->
