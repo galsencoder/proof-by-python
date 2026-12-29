@@ -2,6 +2,8 @@
 
 **English** · [Français](README.fr.md)
 
+[![Checks](https://github.com/galsencoder/proof-by-python/actions/workflows/prove.yml/badge.svg)](https://github.com/galsencoder/proof-by-python/actions/workflows/prove.yml)
+
 Machine learning papers say "it is well known that…". This repository shows why.
 
 Each page takes one theorem behind modern AI and gives you:

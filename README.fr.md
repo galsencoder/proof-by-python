@@ -2,6 +2,8 @@
 
 [English](README.md) · **Français**
 
+[![Checks](https://github.com/galsencoder/proof-by-python/actions/workflows/prove.yml/badge.svg)](https://github.com/galsencoder/proof-by-python/actions/workflows/prove.yml)
+
 Les articles d'apprentissage automatique disent « il est bien connu que… ». Ce dépôt montre pourquoi.
 
 Chaque page prend un théorème derrière l'IA moderne et vous donne :
