@@ -15,7 +15,7 @@ Chaque page prend un théorème derrière l'IA moderne et vous donne :
 5. **L'endroit où ça casse** : on retire une hypothèse et on le regarde échouer, dans le code.
 
 <!-- count -->
-**30 théorèmes, 60 vérifications.**
+**31 théorèmes, 62 vérifications.**
 <!-- /count --> Un test ne prouve pas un théorème, et nous ne prétendons jamais le contraire. La preuve est sur la page. Le code nous garde honnêtes.
 
 ## Par où commencer
@@ -90,6 +90,7 @@ Il suffit d'avoir Python 3.10 ou plus récent. Pas de carte graphique, pas de do
 | [L'inégalité de Gibbs : KL ≥ 0](theorems/5_information/gibbs_inequality/README.fr.md) | Croire à la mauvaise distribution coûte toujours quelque chose. Le prix est nul seulement quand on a raison. |
 | [L'inégalité de traitement des données](theorems/5_information/data_processing/README.fr.md) | En traitant des données, on peut perdre de l'information. On ne peut jamais en créer. |
 | [La borne variationnelle (ELBO)](theorems/5_information/elbo/README.fr.md) | Quand une probabilité est trop difficile à calculer, on fait monter un plancher placé juste en dessous. |
+| [L'inégalité de Pinsker](theorems/5_information/pinsker/README.fr.md) | Si deux modèles ont une petite divergence KL, aucune question fermée ne les distingue facilement. |
 | [Softmax maximise le score plus l'entropie](theorems/5_information/softmax_max_entropy/README.fr.md) | Softmax n'est pas une formule arbitraire. C'est la réponse exacte à une question simple. |
 | [Le théorème de codage de Shannon](theorems/5_information/source_coding/README.fr.md) | Jusqu'où peut-on réduire un fichier ? Jusqu'à son entropie, et pas un bit de moins en moyenne. |
 
@@ -127,6 +128,7 @@ graph LR
   gibbs_inequality["L'inégalité de Gibbs : KL ≥ 0"]
   data_processing["L'inégalité de traitement des données"]
   elbo["La borne variationnelle (ELBO)"]
+  pinsker["L'inégalité de Pinsker"]
   softmax_max_entropy["Softmax maximise le score plus l'entropie"]
   source_coding["Le théorème de codage de Shannon"]
   spectral_theorem --> svd
@@ -140,6 +142,7 @@ graph LR
   jensen --> gibbs_inequality
   gibbs_inequality --> data_processing
   gibbs_inequality --> elbo
+  gibbs_inequality --> pinsker
   gibbs_inequality --> softmax_max_entropy
   gibbs_inequality --> source_coding
   classDef default fill:#fbf6ec,stroke:#0e0e10,color:#0e0e10

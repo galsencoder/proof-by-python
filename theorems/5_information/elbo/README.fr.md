@@ -90,5 +90,5 @@ La borne ne vaut que ce que vaut la famille de $`q`$ autorisée. Si deux variabl
 
 **Vérifiez vous-même :** `python prove.py elbo` · [theorem.py](theorem.py)
 
-**Théorème suivant :** [Softmax maximise le score plus l'entropie](../../5_information/softmax_max_entropy/README.fr.md)
+**Théorème suivant :** [L'inégalité de Pinsker](../../5_information/pinsker/README.fr.md)
 <!-- /bottom -->

@@ -75,7 +75,7 @@ KL ressemble à une distance mais **n'en est pas une**. Elle n'est pas symétriq
 
 **La preuve utilise :** [L'inégalité de Jensen](../../3_probability/jensen/README.fr.md)
 
-**Utilisé par :** [L'inégalité de traitement des données](../../5_information/data_processing/README.fr.md), [La borne variationnelle (ELBO)](../../5_information/elbo/README.fr.md), [Softmax maximise le score plus l'entropie](../../5_information/softmax_max_entropy/README.fr.md), [Le théorème de codage de Shannon](../../5_information/source_coding/README.fr.md)
+**Utilisé par :** [L'inégalité de traitement des données](../../5_information/data_processing/README.fr.md), [La borne variationnelle (ELBO)](../../5_information/elbo/README.fr.md), [L'inégalité de Pinsker](../../5_information/pinsker/README.fr.md), [Softmax maximise le score plus l'entropie](../../5_information/softmax_max_entropy/README.fr.md), [Le théorème de codage de Shannon](../../5_information/source_coding/README.fr.md)
 
 **Vérifiez vous-même :** `python prove.py gibbs_inequality` · [theorem.py](theorem.py)
 

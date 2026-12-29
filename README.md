@@ -15,7 +15,7 @@ Each page takes one theorem behind modern AI and gives you:
 5. **Where it breaks**: remove one assumption and watch it fail, in code.
 
 <!-- count -->
-**30 theorems, 60 checks.**
+**31 theorems, 62 checks.**
 <!-- /count --> A test cannot prove a theorem, and we never pretend it does. The proof is on the page. The code keeps us honest.
 
 ## Start here
@@ -90,6 +90,7 @@ You only need Python 3.10 or later. No GPU, no dataset, no account.
 | [Gibbs' inequality: KL ≥ 0](theorems/5_information/gibbs_inequality/README.md) | Believing the wrong distribution always costs something. The cost is zero only when you are right. |
 | [The data processing inequality](theorems/5_information/data_processing/README.md) | You can lose information by processing data. You can never create it. |
 | [The evidence lower bound (ELBO)](theorems/5_information/elbo/README.md) | When a probability is too hard to compute, climb a floor that sits just below it. |
+| [Pinsker's inequality](theorems/5_information/pinsker/README.md) | If two models have a small KL divergence, no yes-or-no question can tell them apart easily. |
 | [Softmax maximizes score plus entropy](theorems/5_information/softmax_max_entropy/README.md) | Softmax is not an arbitrary formula. It is the exact answer to a simple question. |
 | [Shannon's source coding theorem](theorems/5_information/source_coding/README.md) | How small can a file get? Its entropy, and not one bit less on average. |
 
@@ -127,6 +128,7 @@ graph LR
   gibbs_inequality["Gibbs' inequality: KL ≥ 0"]
   data_processing["The data processing inequality"]
   elbo["The evidence lower bound (ELBO)"]
+  pinsker["Pinsker's inequality"]
   softmax_max_entropy["Softmax maximizes score plus entropy"]
   source_coding["Shannon's source coding theorem"]
   spectral_theorem --> svd
@@ -140,6 +142,7 @@ graph LR
   jensen --> gibbs_inequality
   gibbs_inequality --> data_processing
   gibbs_inequality --> elbo
+  gibbs_inequality --> pinsker
   gibbs_inequality --> softmax_max_entropy
   gibbs_inequality --> source_coding
   classDef default fill:#fbf6ec,stroke:#0e0e10,color:#0e0e10
