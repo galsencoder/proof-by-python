@@ -1,0 +1,29 @@
+name: New theorem
+description: Propose a theorem, or say that you are writing one
+labels: [theorem]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name of the theorem
+    validations:
+      required: true
+  - type: textarea
+    id: statement
+    attributes:
+      label: Statement, with its assumptions
+    validations:
+      required: true
+  - type: textarea
+    id: breaks
+    attributes:
+      label: Which assumption will you remove to show where it breaks?
+  - type: dropdown
+    id: who
+    attributes:
+      label: Do you want to write it yourself?
+      options:
+        - "Yes"
+        - "No, this is only an idea"
+    validations:
+      required: true

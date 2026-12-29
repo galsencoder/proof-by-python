@@ -1,0 +1,21 @@
+name: Mistake in a proof or in the code
+description: The most useful thing you can report
+labels: [mistake]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Which theorem?
+    validations:
+      required: true
+  - type: textarea
+    id: line
+    attributes:
+      label: Which sentence or formula is wrong, and why?
+      description: A counterexample is perfect.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: How would you fix it? (optional)

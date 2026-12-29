@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 577" role="img" aria-label="Proof by Python: the theorems behind AI, proved, coded and checked">
+<style>
+.line { animation: show 0.01s linear both }
+@keyframes show { from { opacity: 0 } to { opacity: 1 } }
+@media (prefers-reduced-motion: reduce) { .line { animation: none } }
+</style>
+<rect width="1120" height="577" rx="14" fill="#0e0e10"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="56" y="92" font-size="50" font-weight="800" fill="#fbf6ec">Proof by <tspan fill="#ff6b0a">Python</tspan></text>
+<text x="56" y="132" font-size="21" fill="#b9b2a4">The theorems behind AI. Proved on paper, coded from the proof, checked by machine.</text>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">
+<text x="56" y="194" fill="#fbf6ec"><tspan fill="#ff6b0a">$</tspan> python prove.py</text>
+<text class="line" style="animation-delay:1.0s" x="56" y="236" fill="#ff6b0a">holds</text>
+<text class="line" style="animation-delay:1.0s" x="130" y="236" fill="#fbf6ec">The singular value decomposition</text>
+<text class="line" style="animation-delay:1.0s" x="480" y="236" fill="#fbf6ec">A = UΣVᵀ up to 2e-15</text>
+<text class="line" style="animation-delay:1.4s" x="56" y="261" fill="#b9b2a4">breaks</text>
+<text class="line" style="animation-delay:1.4s" x="130" y="261" fill="#fbf6ec"></text>
+<text class="line" style="animation-delay:1.4s" x="480" y="261" fill="#b9b2a4">floating point: σ₂ = 1e-10 comes out as 3.7e-09</text>
+<text class="line" style="animation-delay:1.9s" x="56" y="293" fill="#ff6b0a">holds</text>
+<text class="line" style="animation-delay:1.9s" x="130" y="293" fill="#fbf6ec">Gradient descent converges in 1/k</text>
+<text class="line" style="animation-delay:1.9s" x="480" y="293" fill="#fbf6ec">50 problems × 1,000 steps, all under the bound (at most 12% of it)</text>
+<text class="line" style="animation-delay:2.4s" x="56" y="318" fill="#b9b2a4">breaks</text>
+<text class="line" style="animation-delay:2.4s" x="130" y="318" fill="#fbf6ec"></text>
+<text class="line" style="animation-delay:2.4s" x="480" y="318" fill="#b9b2a4">not smooth: on |x| with step 1, still at -0.7 after 1,001 steps</text>
+<text class="line" style="animation-delay:2.8s" x="56" y="350" fill="#ff6b0a">holds</text>
+<text class="line" style="animation-delay:2.8s" x="130" y="350" fill="#fbf6ec">The James–Stein paradox</text>
+<text class="line" style="animation-delay:2.8s" x="480" y="350" fill="#fbf6ec">total error in dimension 10, obvious = 10, James–Stein = 2.0, 2.8 …</text>
+<text class="line" style="animation-delay:3.3s" x="56" y="375" fill="#b9b2a4">breaks</text>
+<text class="line" style="animation-delay:3.3s" x="130" y="375" fill="#fbf6ec"></text>
+<text class="line" style="animation-delay:3.3s" x="480" y="375" fill="#b9b2a4">a single coordinate can lose: its error goes from 1.0 to 2.9</text>
+<text class="line" style="animation-delay:3.7s" x="56" y="407" fill="#ff6b0a">holds</text>
+<text class="line" style="animation-delay:3.7s" x="130" y="407" fill="#fbf6ec">Softmax maximizes score plus entropy</text>
+<text class="line" style="animation-delay:3.7s" x="480" y="407" fill="#fbf6ec">300 score vectors × 1,000 rivals: softmax is never beaten</text>
+<text class="line" style="animation-delay:4.2s" x="56" y="432" fill="#b9b2a4">breaks</text>
+<text class="line" style="animation-delay:4.2s" x="130" y="432" fill="#fbf6ec"></text>
+<text class="line" style="animation-delay:4.2s" x="480" y="432" fill="#b9b2a4">near temperature 0: moving one score by 0.02 moves its probability …</text>
+<text class="line" style="animation-delay:4.6s" x="56" y="464" fill="#ff6b0a">holds</text>
+<text class="line" style="animation-delay:4.6s" x="130" y="464" fill="#fbf6ec">Self-attention ignores word order</text>
+<text class="line" style="animation-delay:4.6s" x="480" y="464" fill="#fbf6ec">200 shuffled sentences: the outputs are only shuffled, up to 9e-16</text>
+<text class="line" style="animation-delay:5.1s" x="56" y="489" fill="#b9b2a4">breaks</text>
+<text class="line" style="animation-delay:5.1s" x="130" y="489" fill="#fbf6ec"></text>
+<text class="line" style="animation-delay:5.1s" x="480" y="489" fill="#b9b2a4">order becomes visible with a causal mask (6.4) or with positions (5.4)</text>
+<text class="line" style="animation-delay:5.5s" x="56" y="533" fill="#fbf6ec">30 theorems checked. A check is evidence. The proof is on the page.</text>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Proof by Python: the theorems behind AI, proved, coded and checked"
+message: "If this repository helps your work, you can cite it like this."
+type: software
+authors:
+  - name: "Galsen Code"
+url: "https://github.com/galsencoder/proof-by-python"
+license: MIT
